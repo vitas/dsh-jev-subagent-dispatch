@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow
 semantic versioning.
 
+## [0.8.2] - 2026-12-02
+
+- Rebuild the browser bundle after the version bump so Git installs display the released version.
+
 ## [0.8.1] - 2026-12-02
 
 - Verify plugin startup with DeepSeek Harness `0.2.2-rc.5` and run the offline test suite.
